@@ -1,0 +1,12 @@
+name: mediq
+description: MediQ Smart Healthcare Queue and Appointment Management System
+publish_to: 'none'
+version: 1.0.0+1
+environment:
+  sdk: ^3.14.4
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.9
+flutter:
+  uses-material-design: true
